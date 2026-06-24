@@ -1,6 +1,6 @@
-from imgui_bundle import imgui, immapp
+import guify
 
-def gui():
-    imgui.text("Hello!")
-
-immapp.run(gui, window_title="Mon App", window_size=(800, 600))
+guify.testing.run("widgets")
+guify.testing.run("draw")
+guify.testing.run("containers")
+guify.testing.run("theme")
